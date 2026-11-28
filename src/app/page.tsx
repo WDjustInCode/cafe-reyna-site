@@ -9,6 +9,7 @@ import { HondurasRegions } from './components/HondurasRegions';
 import { HonduranVarietals } from './components/HonduranVarietals';
 import { OurFarmers } from './components/OurFarmers';
 import { WhyReyna } from './components/WhyReyna';
+import { MeetReyna } from './components/MeetReyna';
 import { SubscribeSection } from './components/SubscribeSection';
 import { fetchAllBatchViewModels, fetchRegionInventory, fetchVarietalInventory, fetchProcessInventory } from './lib/api';
 import { processMatches } from './lib/process';
@@ -113,8 +114,8 @@ export default async function Home() {
                 <h3>Small-Batch Roasts</h3>
               </div>
               <p className="text-base leading-[1.7] text-[#4a4037]">
-                Weekly roasts with each batch assigned a
-                unique ID for full transparency.
+                Roasted fresh in small batches as the last one sells out,
+                each with a unique ID for full transparency.
               </p>
             </div>
             <div className="flex flex-col gap-6">
@@ -253,10 +254,13 @@ export default async function Home() {
           </Suspense>
         </section>
 
-        {/* 8. Why Café Reyna */}
+        {/* 8. Meet Reyna */}
+        <MeetReyna />
+
+        {/* 9. Why Café Reyna */}
         <WhyReyna />
 
-        {/* 9. Subscribe */}
+        {/* 10. Subscribe */}
         <SubscribeSection />
 
         {/* Final CTA — hidden until launch */}
