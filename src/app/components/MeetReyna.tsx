@@ -24,9 +24,11 @@ export function MeetReyna() {
 
       <div className="space-y-5 text-base leading-[1.7] text-[#4a4037]">
         <p>
-          Café Reyna is named for Reyna, the heart of our family. She grew up
-          in Marcala, Honduras, where her father farmed coffee. At just
-          thirteen, she came to California to live with her aunt and cousin.
+          Café Reyna is named for Reyna, because without her, none of this
+          would be possible. She grew up in Marcala, Honduras, where her father
+          farmed coffee. At just thirteen, she came to California to live with
+          her aunt and cousin, speaking only Spanish. She learned a new
+          language and built a new life from the ground up.
         </p>
         <p>
           Coffee still runs in the family. Today our beans come from two farms
