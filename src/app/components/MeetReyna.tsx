@@ -13,12 +13,12 @@ export function MeetReyna() {
         </p>
         <h2 className="heading-section">Meet Reyna</h2>
         <Image
-          src="/crown-logo.png"
-          alt=""
-          aria-hidden="true"
-          width={105}
-          height={35}
-          className="h-[35px] w-auto object-contain opacity-80"
+          src="/reyna.webp"
+          alt="Reyna, the namesake of Café Reyna, smiling at a café table"
+          width={566}
+          height={671}
+          sizes="(min-width: 768px) 320px, 100vw"
+          className="w-full max-w-[320px] rounded-2xl border border-[#e3d7c5] object-cover"
         />
       </header>
 
